@@ -136,7 +136,7 @@ public class ConfigManager {
     }
     
     public boolean isPvpNotificationsEnabled() {
-        return config.getBoolean("pvp.notifications.enabled", true);
+        return config.getBoolean("pvp.notifications.enabled", false);
     }
     
     // World Settings
@@ -179,7 +179,7 @@ public class ConfigManager {
     
     // UI Settings
     public boolean isWelcomeMessageEnabled() {
-        return config.getBoolean("ui.messages.welcome.enabled", true);
+        return config.getBoolean("ui.messages.welcome.enabled", false);
     }
     
     public String getWelcomeMessage() {

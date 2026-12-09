@@ -96,6 +96,9 @@ detection:
 # PVP SETTINGS
 # ========================================
 pvp:
+  notifications:
+    # Mensagens de chat "PvP Mode" / "PvE Mode"
+    enabled: false
   # Read directly by the plugin (seconds)
   timeout: 10
 
@@ -215,6 +218,9 @@ integrations:
 ui:
   # Chat messages
   messages:
+    welcome:
+      # Mensagem "Controller-friendly combat enabled" ao entrar
+      enabled: false
     # Enable chat notifications
     enabled: true
     

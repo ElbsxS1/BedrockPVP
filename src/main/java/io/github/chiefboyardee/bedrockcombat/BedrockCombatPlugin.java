@@ -404,7 +404,7 @@ public class BedrockCombatPlugin extends JavaPlugin implements Listener, TabComp
             playersInPvP.add(playerId);
             setJavaCombat(player);
             
-            if (bedrockPlayers.contains(playerId)) {
+            if (bedrockPlayers.contains(playerId) && configManager.isPvpNotificationsEnabled()) {
                 player.sendMessage(ChatColor.translateAlternateColorCodes('&', "&c&lPvP Mode &7&l> &cTemporary Java combat for fair PvP"));
             }
             
@@ -440,7 +440,7 @@ public class BedrockCombatPlugin extends JavaPlugin implements Listener, TabComp
             // Revert to preferred combat mode
             applyCombatMode(player);
             
-            if (bedrockPlayers.contains(playerId)) {
+            if (bedrockPlayers.contains(playerId) && configManager.isPvpNotificationsEnabled()) {
                 player.sendMessage(ChatColor.translateAlternateColorCodes('&', "&a&lPvE Mode &7&l> &aController-friendly combat restored"));
             }
             
